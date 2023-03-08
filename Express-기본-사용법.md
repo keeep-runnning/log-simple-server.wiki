@@ -1,7 +1,5 @@
 > Express를 공부한 내용을 정리.
 
-- 참고문헌: Node.js 교과서
-
 ## app.js 작성하기
 
 - express에서 사용할 `port 번호`와 `미들웨어` 등을 설정한다.
