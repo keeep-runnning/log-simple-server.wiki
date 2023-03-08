@@ -69,7 +69,7 @@
   - 로그인 후, 요청을 보낼 때마다 cookie에 jwt(access token)이 담겨 알아서 전송되므로 별도의 처리가 필요하지 않다.
   - 로그아웃 시, cookie를 제거하기 위해 서버에 로그아웃 요청을 보내야 한다.
 
-## log-learn-server의 구현 상세
+## log-simple-server의 구현 상세
 
 ### 로그인
 
