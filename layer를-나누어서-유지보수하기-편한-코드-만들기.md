@@ -14,7 +14,7 @@
 ## Layer를 나누어 개선하기
 
 - `Spring MVC` 같은 다른 프레임워크에서는 `controller` - `service` - `repository` 형태로 `layer`를 나누어 코드를 작성한다.
-- `log-learn-server`는 복잡하지 않으므로 `controller` - `repository` 형태로 `layer`를 나누기로 했다.
+- `log-simple-server`는 복잡하지 않으므로 `controller` - `repository` 형태로 `layer`를 나누기로 했다.
   - 비즈니스 로직이 많지 않으므로(대부분 `DB`를 통한 입출력이므로) `service` `layer`를 별도로 만들지 않았다.
 - 개선된 구조
   - `router` - `validator` - `controller` - `repository`
