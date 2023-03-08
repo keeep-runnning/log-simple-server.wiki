@@ -92,7 +92,7 @@ app.use((error, req, res, next) => {
 });
 ```
 
-## log-learn-server에 적용
+## log-simple-server에 적용
 
 ### 기존코드
 
